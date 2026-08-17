@@ -1,0 +1,19 @@
+.grid-item{
+    height: 350px;
+    background-color: aqua;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+}
+
+.child-1{
+    grid-column: 1 / 3;
+}
+
+.child-4{
+    grid-column: span 2;
+}
